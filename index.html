@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HAQQ TECH | Huduma za Chuo na Kompyuta</title>
+<style>
+:root{
+  --bg:#f3f6f4;--surface:#ffffff;--ink:#14231c;--muted:#52635a;--line:#cfd9d3;
+  --brand:#0e6b4f;--brand-ink:#ffffff;--accent:#1f4fd8;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0f1713;--surface:#18231d;--ink:#e8f0eb;--muted:#9bb0a4;--line:#2b3b33;--brand:#3fcf9d;--brand-ink:#08150f;--accent:#8aa8ff;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0f1713;--surface:#18231d;--ink:#e8f0eb;--muted:#9bb0a4;--line:#2b3b33;--brand:#3fcf9d;--brand-ink:#08150f;--accent:#8aa8ff;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding:48px 0 28px}
+h1{font-size:clamp(2rem,7vw,3rem);line-height:1.1;margin:0 0 14px;letter-spacing:-.02em}
+header p{font-size:1.1rem;color:var(--muted);margin:0 0 22px;max-width:52ch}
+.btn{display:inline-block;background:var(--brand);color:var(--brand-ink);padding:13px 20px;border-radius:8px;font-weight:700;text-decoration:none;border:0;font:inherit;font-weight:700;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--line);margin-left:8px}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h2{font-size:1.5rem;margin:40px 0 14px}
+.group{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:16px}
+.group h3{margin:0 0 10px;font-size:1.15rem;color:var(--brand)}
+.group ul{margin:0;padding-left:20px}
+.group li{margin:4px 0}
+form{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px}
+label{display:block;font-weight:600;margin:14px 0 6px}
+label:first-child{margin-top:0}
+input,select,textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+textarea{min-height:110px;resize:vertical}
+.note{color:var(--muted);font-size:.9rem;margin-top:10px}
+.err{color:#c0392b;font-weight:600;margin-top:10px;min-height:1.2em}
+.contacts{display:flex;flex-wrap:wrap;gap:10px}
+.contacts a{flex:1 1 200px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;color:var(--ink);text-decoration:none}
+.contacts b{display:block;color:var(--brand)}
+footer{padding:36px 0 48px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div style="font-weight:800;font-size:1.2rem;color:var(--brand);margin-bottom:14px">HAQQ TECH</div>
+  <h1 id="jina">Msaada wa kazi za chuo na kompyuta, haraka na kwa uhakika</h1>
+  <p>Tuma ombi lako hapa. Nitakujibu kupitia WhatsApp au simu, nikueleze gharama na muda wa kukamilisha.</p>
+  <a class="btn" href="#omba">Tuma ombi</a><a class="btn alt" href="#mawasiliano">Wasiliana nami</a>
+</header>
+
+<main>
+<h2>Huduma ninazotoa</h2>
+<div class="group">
+  <h3>Kazi za chuo</h3>
+  <ul>
+    <li>Kuandika na kupanga assignments na ripoti</li>
+    <li>Pendekezo la utafiti (proposal) na dissertation</li>
+    <li>Presentation (PowerPoint) na CV</li>
+    <li>Kuandika, kupanga muundo na kusahihisha lugha</li>
+    <li>Kufundisha masomo ya computer na programming</li>
+  </ul>
+</div>
+<div class="group">
+  <h3>Huduma za kompyuta</h3>
+  <ul>
+    <li>Kutengeneza kompyuta na kuondoa virusi</li>
+    <li>Kuweka Windows, Office na programu nyingine</li>
+    <li>Kutengeneza tovuti na mifumo midogo</li>
+    <li>Mtandao, printer na vifaa vya ofisi</li>
+    <li>Mafunzo ya msingi ya kompyuta</li>
+  </ul>
+</div>
+
+<h2 id="omba">Tuma ombi lako</h2>
+<form id="f" novalidate>
+  <label for="jinaLako">Jina lako</label>
+  <input id="jinaLako" autocomplete="name">
+  <label for="huduma">Huduma unayohitaji</label>
+  <select id="huduma">
+    <option>Kazi ya chuo (assignment / ripoti)</option>
+    <option>Proposal au dissertation</option>
+    <option>Presentation au CV</option>
+    <option>Kutengeneza kompyuta</option>
+    <option>Kuweka programu / Windows</option>
+    <option>Tovuti au mfumo</option>
+    <option>Mafunzo (kufundishwa)</option>
+    <option>Nyingine</option>
+  </select>
+  <label for="tarehe">Unahitaji lini?</label>
+  <input id="tarehe" placeholder="Mfano: Ijumaa ijayo">
+  <label for="maelezo">Maelezo ya ombi</label>
+  <textarea id="maelezo" placeholder="Eleza kwa ufupi unachohitaji"></textarea>
+  <div class="err" id="err" role="alert"></div>
+  <button class="btn" type="button" id="tuma">Tuma kupitia WhatsApp</button>
+  <div class="note">Ukibonyeza, WhatsApp itafunguka na ujumbe tayari umeandikwa. Unabonyeza tuma tu.</div>
+</form>
+
+<h2 id="mawasiliano">Mawasiliano</h2>
+<div class="contacts">
+  <a id="wa" href="#"><b>WhatsApp</b><span class="tel"></span></a>
+  <a id="simu" href="#"><b>Piga simu</b><span class="tel"></span></a>
+  <a id="barua" href="#"><b>Barua pepe</b><span id="em"></span></a>
+</div>
+</main>
+<footer>© HAQQ TECH. Majibu hutolewa ndani ya saa chache. Bei hutegemea ukubwa wa kazi.</footer>
+</div>
+
+<script>
+/* BADILISHA HAPA: weka taarifa zako halisi */
+var CONFIG = {
+  jina: "HAQQ TECH",
+  simuKimataifa: "255775517118",   // namba bila + na bila nafasi
+  simuMaonyesho: "0775 517 118",
+  barua: "haqqalvin721@gmail.com"
+};
+document.getElementById("wa").href = "https://wa.me/" + CONFIG.simuKimataifa;
+document.getElementById("simu").href = "tel:+" + CONFIG.simuKimataifa;
+document.getElementById("barua").href = "mailto:" + CONFIG.barua;
+document.getElementById("em").textContent = CONFIG.barua;
+document.querySelectorAll(".tel").forEach(function(e){e.textContent = CONFIG.simuMaonyesho;});
+
+document.getElementById("tuma").addEventListener("click", function(){
+  var j = document.getElementById("jinaLako").value.trim();
+  var h = document.getElementById("huduma").value;
+  var t = document.getElementById("tarehe").value.trim();
+  var m = document.getElementById("maelezo").value.trim();
+  var err = document.getElementById("err");
+  if(!j || !m){ err.textContent = "Andika jina lako na maelezo ya ombi kabla ya kutuma."; return; }
+  err.textContent = "";
+  var ujumbe = "Habari HAQQ TECH, naitwa " + j + ".\nHuduma: " + h + (t ? "\nNahitaji: " + t : "") + "\nMaelezo: " + m;
+  window.open("https://wa.me/" + CONFIG.simuKimataifa + "?text=" + encodeURIComponent(ujumbe), "_blank");
+});
+</script>
+</body>
+</html>
