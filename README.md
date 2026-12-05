@@ -1,4 +1,4 @@
-# HAQQ-TECH# HAQQ-TECH
+# HAQQ-TECH# 
 
 Mradi wa teknolojia na programu.
 
